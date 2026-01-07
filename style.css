@@ -1,0 +1,105 @@
+:root {
+    --primary-pink: #ff6b95;    /* لون الأزرار الوردي الحيوي */
+    --soft-bg: #fffafa;        /* خلفية خافتة جداً ومريحة للعين */
+    --card-bg: #ffffff;
+    --text-dark: #4a4a4a;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--soft-bg);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app-container {
+    background: var(--card-bg);
+    width: 90%;
+    max-width: 380px;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(255, 107, 149, 0.08);
+}
+
+header h1 {
+    color: var(--primary-pink);
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+}
+
+.current-date {
+    font-size: 0.85rem;
+    color: #a0a0a0;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: right;
+}
+
+label {
+    display: block;
+    font-size: 0.85rem;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #f0f0f0;
+    border-radius: 12px;
+    box-sizing: border-box;
+    background: #fdfdfd;
+}
+
+input:focus {
+    border-color: var(--primary-pink);
+    outline: none;
+}
+
+.main-btn {
+    width: 100%;
+    background: var(--primary-pink);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(255, 107, 149, 0.2);
+    margin-top: 10px;
+}
+
+.result-card {
+    background: #fff5f8;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+
+.hidden { display: none; }
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    text-align: center;
+}
+
+.info-item .label { color: #999; font-size: 0.75rem; }
+.info-item .value { color: var(--primary-pink); font-size: 1.2rem; font-weight: bold; }
+
+.analysis-text {
+    font-size: 0.85rem;
+    line-height: 1.7;
+    margin-top: 15px;
+    color: #666;
+    border-top: 1px solid #fee;
+    padding-top: 10px;
+}
